@@ -6,6 +6,7 @@ app.post('/paiement', function(req, res) {
     res.json({ success: true });
 });
 
-app.listen(3000, function() {
+const PORT = process.env.PORT || 3000;
+app.listen(PORT, function() {
     console.log('Serveur Fotiepay lance!');
 });
